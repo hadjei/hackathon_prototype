@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/hackathon_prototype/static/css/main.751375bd.css",
+    "main.js": "/hackathon_prototype/static/js/main.32b6b0fa.js",
+    "static/js/453.483a1ec1.chunk.js": "/hackathon_prototype/static/js/453.483a1ec1.chunk.js",
+    "index.html": "/hackathon_prototype/index.html",
+    "main.751375bd.css.map": "/hackathon_prototype/static/css/main.751375bd.css.map",
+    "main.32b6b0fa.js.map": "/hackathon_prototype/static/js/main.32b6b0fa.js.map",
+    "453.483a1ec1.chunk.js.map": "/hackathon_prototype/static/js/453.483a1ec1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.751375bd.css",
+    "static/js/main.32b6b0fa.js"
+  ]
+}
